@@ -1,0 +1,14 @@
+# The private Python space the launcher builds on your Mac
+.venv/
+
+# Python leftovers
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Books you convert while testing (the sample in examples/ stays)
+*.epub
+!examples/*.epub
+
+# Mac leftovers
+.DS_Store
